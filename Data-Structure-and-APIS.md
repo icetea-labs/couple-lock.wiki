@@ -22,8 +22,9 @@
      - sender: string - an username
      - visibilitySuggestion: listed, public, private
      - receiverCanChangeVisibility: none, reduceOnly, all
-     - messsage: string
+     - message: string
      - attachments: array
+         - type: default 'photo'
          - url: string URL
          - caption: string
          - location: {name, lat, long}
